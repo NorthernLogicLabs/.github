@@ -17,10 +17,17 @@ Built with React, TypeScript and Leaflet using SMHI Open Data.
 
 [Try Väderläge](https://vaderlage.kajaqtuc.chatgpt.site/) · [Explore the source code](https://github.com/NorthernLogicLabs/vaderlage)
 
+### [RuleLens ML](https://github.com/NorthernLogicLabs/rulelens-ml)
+
+Can five rules explain a forest of 100 decision trees? Move a point on the map and follow the questions behind a prediction. At a tree depth of three, explore why the simpler model disagrees with the forest in 23 of 200 examples.
+
+Built with Python, scikit-learn and TypeScript using synthetic data.
+
+[Try RuleLens ML](https://rulelens-ml.kajaqtuc.chatgpt.site/) · [Explore the source code](https://github.com/NorthernLogicLabs/rulelens-ml)
+
+
 ### Stockholm Weather Time Capsule
 
 What was the weather like in Stockholm in the past? This app explores historical weather observations from Stockholm Observatory. The original version runs on AWS.
 
-### Machine Learning Rules Extraction
-
-This app explores how to extract rules from machine learning models and express them as conditions people can read.
+ 
